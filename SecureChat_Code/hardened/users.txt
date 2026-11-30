@@ -1,0 +1,2 @@
+argon_test:$argon2id$v=19$m=65536,t=3,p=4$VAQlvEtlKkL0AiKzrh16Ug$hWV3hBsKZOE7iSqDk7edngH/m1dUV0V6V+tnzQxAQ1A
+strong_test:$argon2id$v=19$m=65536,t=3,p=4$tbN5Rg1DIvjw1Bl1Iu341Q$MhI85iX0ADxz6id296CWlEZKDTaed7OT1LgHVGKw6ek
